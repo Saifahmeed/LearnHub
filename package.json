@@ -1,0 +1,35 @@
+{
+  "name": "learnhub",
+  "version": "1.0.0",
+  "description": "LearnHub — University Course Management Portal",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Saifahmeed/LearnHub.git"
+  },
+  "keywords": [
+    "university",
+    "course-management",
+    "react",
+    "vite"
+  ],
+  "author": "Saif Ahmed",
+  "license": "MIT",
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.0.3",
+    "vite": "^8.1.3"
+  },
+  "dependencies": {
+    "framer-motion": "^12.42.2",
+    "lucide-react": "^1.23.0",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "react-router-dom": "^7.18.1",
+    "zustand": "^5.0.14"
+  }
+}
